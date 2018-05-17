@@ -1,6 +1,6 @@
 Encryption Schemes Project is a collection of smaller projects from the book Introduction to Modern Cryptography.
 
-the current fully implemented encryption schemes are:
+the current fully implemented encryption schemes are:\n
 Shift Cipher
 Mono-Alphabetic Substitution Cipher 
 
