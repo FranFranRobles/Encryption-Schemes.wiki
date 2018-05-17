@@ -1,7 +1,7 @@
 Encryption Schemes Project is a collection of smaller projects from the book Introduction to Modern Cryptography.
 
 The current fully implemented encryption schemes are:
-Shift Cipher
+Shift Cipher,
 Mono-Alphabetic Substitution Cipher 
 
 The project has no set end date and it will be continuously updated to include more encryption schemes as progression into the book occurs. 
