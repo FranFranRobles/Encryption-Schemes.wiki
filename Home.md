@@ -3,7 +3,8 @@ Encryption Schemes Project is a collection of smaller projects from the book Int
 The current fully implemented encryption schemes are:
 Shift Cipher,
 Mono-Alphabetic Substitution Cipher,
-Vigenere Cipher 
+Vigenere Cipher,
+One Time Pad
 
 The project has no set end date and it will be continuously updated to include more encryption schemes as progression into the book occurs. 
 
